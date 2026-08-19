@@ -1,0 +1,6927 @@
+/*=====================================================
+=                 RESET & BODY
+=====================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f5f5;
+    color:#333;
+}
+
+/*=====================================================
+=                 SIDEBAR
+=====================================================*/
+
+.sidebar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:280px;
+    height:100vh;
+    background:#6b1022;
+    overflow-y:auto;
+    overflow-x:hidden;
+    padding:25px;
+    box-shadow:5px 0 15px rgba(0,0,0,.15);
+}
+
+.sidebar::-webkit-scrollbar{
+    width:8px;
+}
+
+.sidebar::-webkit-scrollbar-thumb{
+    background:#9b3b56;
+    border-radius:10px;
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.logo img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    border:4px solid white;
+    object-fit:cover;
+}
+
+.logo h2{
+    color:white;
+    font-size:25px;
+    line-height:33px;
+    margin-top:15px;
+    font-weight:700;
+}
+
+.logo p{
+    color:#f1f1f1;
+    margin-top:8px;
+    font-size:15px;
+}
+
+/*=====================================================
+=                 MENU
+=====================================================*/
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin-bottom:12px;
+}
+
+.sidebar li a{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    padding:15px 18px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.3s;
+
+    font-size:17px;
+
+    font-weight:500;
+
+}
+
+.sidebar li a i{
+    width:22px;
+    text-align:center;
+}
+
+.sidebar li:hover a{
+    background:white;
+    color:#6b1022;
+}
+
+.sidebar li.active a{
+    background:white;
+    color:#6b1022;
+}
+
+/*=====================================================
+=                 CONTENT
+=====================================================*/
+
+.content{
+    margin-left:310px;
+    padding:35px;
+
+    box-sizing:border-box;
+    width:calc(100% - 310px);
+
+    overflow-x:auto;
+}
+/*=====================================================
+=                 HERO
+=====================================================*/
+
+.hero{
+    margin-bottom:45px;
+}
+
+.hero-content{
+
+    background:
+    linear-gradient(
+    rgba(255,255,255,.55),
+    rgba(255,255,255,.55)),
+    url("image/Foto Kantor Desa Huta Gurgur.jpeg");
+
+    background-size:cover;
+    background-position:center;
+
+    border-radius:25px;
+
+    min-height:420px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:70px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+
+}
+
+.hero-text{
+    max-width:900px;
+}
+
+.hero-text h4{
+
+    color:#8f1f37;
+
+    font-size:22px;
+
+    letter-spacing:2px;
+
+    margin-bottom:15px;
+
+    font-weight:700;
+
+}
+
+.hero-text h1{
+
+    font-size:68px;
+
+    color:#6b1022;
+
+    font-weight:800;
+
+    margin-bottom:10px;
+
+    line-height:75px;
+
+}
+
+.hero-text h1 span{
+
+    color:#9b1d3e;
+
+}
+
+.hero-text h2{
+
+    font-size:42px;
+
+    color:white;
+
+    text-shadow:2px 2px 10px rgba(0,0,0,.25);
+
+    margin-bottom:25px;
+
+}
+
+.hero-text p{
+
+    font-size:20px;
+
+    color:#444;
+
+    line-height:34px;
+
+    margin-bottom:35px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    background:#8f1f37;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:#6b1022;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.18);
+
+}
+
+/*=====================================================
+=                 SECTION TITLE
+=====================================================*/
+
+.section-title{
+
+    font-size:38px;
+
+    color:#6b1022;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+.section-title span{
+
+    color:#9b1d3e;
+
+}
+/*=====================================================
+=                 WELCOME
+=====================================================*/
+
+.welcome{
+    margin-bottom:45px;
+}
+
+.welcome-box{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    border-left:8px solid #6b1022;
+
+}
+
+.welcome-box h2{
+
+    color:#6b1022;
+
+    font-size:34px;
+
+    margin-bottom:20px;
+
+}
+
+.welcome-box p{
+
+    color:#555;
+
+    font-size:18px;
+
+    line-height:34px;
+
+    text-align:justify;
+
+}
+
+/*=====================================================
+=                 MENU BERANDA
+=====================================================*/
+
+.menu-beranda{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+}
+
+/*=====================================================
+=                 CARD
+=====================================================*/
+
+.card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    border-top:5px solid #6b1022;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.card i{
+
+    font-size:42px;
+
+    color:#8f1f37;
+
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    color:#6b1022;
+
+    font-size:25px;
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#555;
+
+    font-size:17px;
+
+    line-height:30px;
+
+    text-align:justify;
+
+}
+
+/*=====================================================
+=                 MENU CARD
+=====================================================*/
+
+.menu-card{
+
+    .card{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:22px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+    border-top:5px solid #6b1022;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    min-height:260px;
+
+}
+
+.menu-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.menu-card h3{
+
+    color:#6b1022;
+
+    font-size:28px;
+
+    margin-bottom:18px;
+
+}
+
+.menu-card p{
+
+    color:#555;
+
+    line-height:30px;
+
+    text-align:justify;
+
+}
+
+.menu-card ul{
+
+    margin-left:20px;
+
+    margin-top:15px;
+
+}
+
+.menu-card ul li{
+
+    margin-bottom:10px;
+
+    line-height:28px;
+
+}
+
+/*=====================================================
+=                 TABLE
+=====================================================*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+    border: 2px solid #6b1022;
+}
+
+table th {
+    background: #6b1022;
+    color: white;
+    padding: 15px;
+    text-align: center;
+
+    /* GARIS TABEL */
+    border: 1px solid #6b1022;
+}
+
+table td {
+    padding: 15px;
+    text-align: center;
+
+    /* GARIS TABEL */
+    border: 1px solid #6b1022;
+}
+
+table tbody tr:hover {
+    background: #f8f1f3;
+}
+/*=====================================================
+=                 GALERI
+=====================================================*/
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+}
+
+.gallery img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    transition:.3s;
+
+}
+
+.gallery img:hover{
+
+    transform:scale(1.05);
+
+}
+canvas{
+    width:100% !important;
+    height:280px !important;
+}
+
+.card h3{
+    text-align:center;
+    margin-bottom:20px;
+}
+/*=====================================================
+=          IKON PANAH CARD
+=====================================================*/
+
+.next-icon{
+
+    margin-top:auto;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+}
+
+.next-icon i{
+
+    font-size:30px;
+
+    color:#8f1f37;
+
+    transition:.3s;
+
+}
+
+.next-icon i:hover{
+
+    color:#6b1022;
+
+    transform:translateX(5px);
+
+}
+/* ===========================
+   OFFICIAL PROFILE
+=========================== */
+
+/*=====================================================
+=                 OFFICIAL PROFILE
+=====================================================*/
+
+.official-profile{
+
+    padding:60px 0;
+
+}
+
+.official-card{
+
+    background:#fff;
+
+    border-radius:25px;
+
+    border-left:8px solid #6b1022;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:40px;
+
+    padding:40px;
+
+    transition:.3s;
+
+}
+
+.official-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.official-photo{
+    width:150px;
+    height:150px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    overflow:hidden;
+
+    flex-shrink:0;
+}
+.official-photo img{
+    width:150px !important;
+    height:150px !important;
+    max-width:150px !important;
+    max-height:150px !important;
+
+    object-fit:cover;
+    object-position:top center;
+
+    border-radius:50%;
+
+    border:5px solid #6b1022;
+
+    display:block;
+}
+.official-info{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.official-info h2{
+
+    font-size:42px;
+
+    color:#6b1022;
+
+    margin-bottom:15px;
+
+    font-weight:700;
+
+}
+
+.official-info span{
+
+    display:inline-block;
+
+    background:#8f1f37;
+
+    color:#fff;
+
+    padding:12px 35px;
+
+    border-radius:40px;
+
+    font-size:20px;
+
+    font-weight:600;
+
+}
+
+.official-profile .btn{
+
+    margin-top:35px;
+
+}
+
+@media(max-width:768px){
+
+    .official-card{
+    background:#fff;
+    border-radius:25px;
+    border-left:8px solid #6b1022;
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+
+    display:flex;
+    align-items:center;
+    gap:30px;
+
+    padding:35px;
+}
+
+    .official-photo{
+
+        flex:none;
+
+    }
+
+    .official-info h2{
+
+        font-size:30px;
+
+    }
+
+}
+/*=====================================================
+=          ORGANIZATION TREE
+=====================================================*/
+
+.tree{
+    display:flex;
+    justify-content:center;
+    overflow-x:auto;
+    padding:40px 20px;
+}
+
+.tree ul{
+    position:relative;
+    padding-top:25px;
+    display:flex;
+    justify-content:center;
+}
+
+.tree li{
+    list-style:none;
+    text-align:center;
+    position:relative;
+    padding:20px 15px 0 15px;
+}
+
+/* Garis Horizontal */
+
+.tree li::before,
+.tree li::after{
+
+    content:'';
+    position:absolute;
+    top:0;
+    right:50%;
+    width:50%;
+    height:20px;
+    border-top:2px solid #6b1022;
+
+}
+
+.tree li::after{
+
+    right:auto;
+    left:50%;
+    border-left:2px solid #6b1022;
+
+}
+
+.tree li:only-child::before,
+.tree li:only-child::after{
+
+    display:none;
+
+}
+
+.tree li:first-child::before{
+
+    border:none;
+
+}
+
+.tree li:last-child::after{
+
+    border:none;
+
+}
+
+.tree ul ul::before{
+
+    content:'';
+    position:absolute;
+    top:0;
+    left:50%;
+    width:2px;
+    height:25px;
+    background:#6b1022;
+
+}
+
+/* Kotak */
+
+.node{
+
+    background:#fff;
+    border-top:5px solid #6b1022;
+    border-radius:18px;
+    padding:18px 25px;
+    min-width:220px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    transition:.3s;
+
+}
+
+.node:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.node h3{
+
+    color:#6b1022;
+    margin-bottom:8px;
+    font-size:20px;
+
+}
+
+.node p{
+
+    color:#555;
+    font-size:16px;
+
+}
+/*================ POTENSI PERTANIAN =================*/
+
+table tbody tr{
+    transition:.3s;
+}
+
+table tbody tr:hover{
+    background:#f9ecef;
+}
+
+table td:first-child{
+    font-weight:700;
+}
+
+table td{
+    vertical-align:middle;
+}
+
+@media(max-width:768px){
+
+    table{
+        font-size:14px;
+    }
+
+    table th,
+    table td{
+        padding:12px;
+    }
+
+}
+/* Tombol panah submenu */
+.submenu-arrow{
+    display:flex;
+    justify-content:flex-end;
+    margin:25px 0;
+}
+
+.submenu-arrow a{
+    font-size:55px;
+    color:#8b1e3f;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.submenu-arrow a:hover{
+    color:#6b1022;
+    transform:translateX(6px);
+}
+/* =====================================================
+   STRUKTUR PERANGKAT DESA
+===================================================== */
+
+.struktur-perangkat{
+    padding:40px 25px 60px;
+    overflow-x:auto;
+}
+
+.judul-struktur{
+    text-align:center;
+    color:#6b1022;
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+
+/* AREA BAGAN */
+
+.bagan-perangkat{
+    width:100%;
+    max-width:1050px;
+    min-width:850px;
+    margin:0 auto;
+}
+
+
+/* ================= SEKRETARIS ================= */
+
+.tingkat-sekretaris{
+    display:flex;
+    justify-content:center;
+}
+
+
+/* ================= KARTU ================= */
+
+.kartu-perangkat{
+    width:170px;
+    min-height:215px;
+
+    background:#ffffff;
+
+    border-top:4px solid #6b1022;
+    border-radius:14px;
+
+    padding:10px;
+
+    text-align:center;
+
+    box-shadow:0 6px 16px rgba(0,0,0,.12);
+
+    position:relative;
+    z-index:2;
+}
+
+
+/* FOTO */
+
+.kartu-perangkat img{
+    width:95px;
+    height:115px;
+
+    object-fit:cover;
+    object-position:center top;
+
+    display:block;
+
+    margin:0 auto 8px;
+
+    border-radius:8px;
+}
+
+
+/* NAMA */
+
+.kartu-perangkat h3{
+    color:#6b1022;
+
+    font-size:14px;
+    line-height:18px;
+
+    margin:5px 0;
+
+    font-weight:700;
+}
+
+
+/* JABATAN */
+
+.kartu-perangkat p{
+    color:#555;
+
+    font-size:12px;
+    line-height:17px;
+
+    margin:0;
+}
+
+
+/* ================= GARIS ================= */
+
+.garis-turun{
+    width:2px;
+    height:35px;
+
+    background:#6b1022;
+
+    margin:0 auto;
+}
+
+
+/* GARIS HORIZONTAL */
+
+.garis-horizontal{
+    height:2px;
+    background:#6b1022;
+    margin:0 auto;
+}
+
+
+/* GARIS UNTUK 4 PERANGKAT */
+
+.garis-empat{
+    width:78%;
+}
+
+
+/* GARIS UNTUK 3 KEPALA DUSUN */
+
+.garis-tiga{
+    width:58%;
+}
+
+
+/* ================= BARIS PERANGKAT ================= */
+
+.baris-perangkat{
+    display:grid;
+    justify-items:center;
+    align-items:start;
+}
+
+
+/* EMPAT KOLOM */
+
+.baris-perangkat.empat{
+    grid-template-columns:repeat(4, 1fr);
+}
+
+
+/* TIGA KOLOM */
+
+.baris-perangkat.tiga{
+    grid-template-columns:repeat(3, 1fr);
+}
+
+
+/* ================= CABANG ================= */
+
+.cabang{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+
+/* GARIS KECIL TURUN KE KARTU */
+
+.garis-cabang{
+    width:2px;
+    height:25px;
+    background:#6b1022;
+}
+
+
+/* JARAK ANTAR TINGKAT */
+
+.garis-jarak{
+    margin-top:30px;
+}
+
+
+/* ================= TOMBOL KEMBALI ================= */
+
+.tombol-kembali-perangkat{
+    text-align:center;
+    margin-top:45px;
+}
+/* =====================================================
+   TABEL KOMODITAS UNGGULAN
+===================================================== */
+
+.tabel-komoditas-section{
+    width: 100%;
+    padding: 40px 50px;
+    box-sizing: border-box;
+}
+
+.judul-tabel{
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.table-komoditas-container{
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* TABEL UTAMA */
+
+table.tabel-komoditas{
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    margin: 20px auto !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+}
+
+
+/* KEPALA TABEL */
+
+table.tabel-komoditas th{
+
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    border: 1px solid #6b1022 !important;
+
+    padding: 14px 10px !important;
+
+    text-align: center !important;
+
+    vertical-align: middle !important;
+
+    font-weight: 600 !important;
+}
+
+
+/* ISI TABEL */
+
+table.tabel-komoditas td{
+
+    background: #ffffff !important;
+
+    color: #333333 !important;
+
+    border: 1px solid #6b1022 !important;
+
+    padding: 13px 10px !important;
+
+    text-align: center !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* KOLOM INDIKATOR */
+
+table.tabel-komoditas td:nth-child(2){
+
+    text-align: left !important;
+
+    font-weight: 500;
+}
+
+
+/* EFEK SAAT DISOROT */
+
+table.tabel-komoditas tbody tr:hover td{
+
+    background: #f8eef1 !important;
+}
+/* =====================================================
+   ALAMAT KANTOR DESA
+===================================================== */
+
+.alamat-card{
+    max-width:750px;
+    margin:30px auto;
+    padding:30px;
+
+    display:flex;
+    align-items:center;
+    gap:30px;
+
+    background:#ffffff;
+
+    border-top:4px solid #6b1022;
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.10);
+}
+
+.alamat-icon{
+    width:100px;
+    height:100px;
+
+    background:#6b1022;
+    color:#ffffff;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-shrink:0;
+}
+
+.alamat-icon i{
+    font-size:40px;
+}
+
+.alamat-info h3{
+    color:#6b1022;
+    font-size:22px;
+    margin-bottom:15px;
+}
+
+.alamat-info p{
+    color:#555;
+    font-size:15px;
+    line-height:1.8;
+    margin:7px 0;
+}
+
+.alamat-info p i{
+    color:#6b1022;
+    width:25px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+
+    .alamat-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
+/* =====================================================
+   INFORMASI ALAMAT KANTOR - VERSI BARU
+===================================================== */
+
+.alamat-baru {
+    width: 100%;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+
+/* KOTAK BESAR */
+
+.alamat-baru-box {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 30px auto;
+
+    background: #ffffff;
+
+    border-top: 5px solid #6b1022;
+    border-radius: 20px;
+
+    padding: 35px;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+
+/* HEADER */
+
+.alamat-baru-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* ICON GEDUNG */
+
+.alamat-baru-icon {
+    width: 75px;
+    height: 75px;
+
+    margin: 0 auto 15px;
+
+    background: #6b1022;
+
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.alamat-baru-icon i {
+    font-size: 32px;
+}
+
+
+/* JUDUL */
+
+.alamat-baru-header h2 {
+    color: #6b1022;
+    font-size: 26px;
+    margin: 0;
+}
+
+
+/* =====================================================
+   INI YANG MEMBUAT 4 KOTAK KE SAMPING
+===================================================== */
+
+.alamat-baru-grid {
+    width: 100%;
+
+    display: grid !important;
+
+    grid-template-columns: repeat(4, 1fr) !important;
+
+    gap: 20px;
+}
+
+
+/* MASING-MASING KOTAK */
+
+.alamat-baru-item {
+    background: #f8eef1 !important;
+
+    border: 2px solid #8f1f37 !important;
+
+    border-radius: 15px;
+
+    min-height: 160px;
+
+    padding: 20px 10px;
+
+    box-sizing: border-box;
+
+    display: flex !important;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* ICON */
+
+.alamat-baru-item i {
+    color: #8f1f37 !important;
+
+    font-size: 30px !important;
+
+    margin-bottom: 12px;
+}
+
+
+/* JUDUL */
+
+.alamat-baru-item h3 {
+    color: #6b1022 !important;
+
+    font-size: 17px;
+
+    margin: 0 0 7px 0;
+}
+
+
+/* ISI */
+
+.alamat-baru-item p {
+    color: #333333 !important;
+
+    font-size: 15px;
+
+    margin: 0;
+}
+
+
+/* HOVER */
+
+.alamat-baru-item:hover {
+    background: #ffffff !important;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(107,16,34,0.15);
+
+    transition: 0.3s;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .alamat-baru-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+}
+
+
+/* HP */
+
+@media (max-width: 600px) {
+
+    .alamat-baru {
+        padding: 30px 15px;
+    }
+
+    .alamat-baru-box {
+        padding: 25px 15px;
+    }
+
+    .alamat-baru-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+}
+}
+/* =====================================================
+   UKURAN FOTO WEBSITE - LEBIH KECIL DAN RAPI
+===================================================== */
+
+/* Foto umum pada halaman informasi */
+.foto-kegiatan,
+.foto-agenda,
+.foto-desa {
+    width: 100%;
+    max-width: 450px;
+    height: 280px;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+    margin: 25px auto;
+
+    border-radius: 15px;
+
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+
+/* FOTO PERANGKAT DESA */
+
+.kartu-perangkat img {
+    width: 95px !important;
+    height: 115px !important;
+
+    max-width: 95px !important;
+    max-height: 115px !important;
+
+    object-fit: cover;
+    object-position: center top;
+
+    display: block;
+    margin: 0 auto 8px;
+
+    border-radius: 8px;
+}
+
+
+/* FOTO PROFIL KEPALA DESA / SEKRETARIS */
+
+.official-photo {
+    width: 150px;
+    height: 150px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.official-photo img {
+    width: 150px !important;
+    height: 150px !important;
+
+    max-width: 150px !important;
+    max-height: 150px !important;
+
+    object-fit: cover;
+    object-position: top center;
+
+    border-radius: 50%;
+
+    border: 5px solid #6b1022;
+
+    display: block;
+}
+
+
+/* FOTO GALERI */
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+}
+
+
+/* TAMPILAN HP */
+
+@media (max-width: 600px) {
+
+    .foto-kegiatan,
+    .foto-agenda,
+    .foto-desa {
+        max-width: 100%;
+        height: 220px;
+    }
+
+}
+/* =====================================================
+   BAGAN STRUKTUR PERANGKAT DESA - VERSI BARU
+===================================================== */
+
+.struktur-baru{
+    width:100%;
+    padding:40px 20px;
+    box-sizing:border-box;
+    overflow-x:auto;
+}
+
+.judul-bagan{
+    text-align:center;
+    color:#6b1022;
+    font-size:30px;
+    margin-bottom:35px;
+
+    /* Geser judul ke kanan agar sejajar dengan foto */
+    transform:translateX(250px);
+}
+
+/* AREA BAGAN */
+
+.bagan-baru{
+    width:900px;
+    margin:0 auto;
+}
+
+
+/* ================= KOTAK PERANGKAT ================= */
+
+.kotak-struktur{
+    width:150px;
+    min-height:205px;
+
+    background:#ffffff;
+
+    border:2px solid #6b1022;
+    border-top:5px solid #6b1022;
+
+    border-radius:12px;
+
+    padding:10px;
+
+    box-sizing:border-box;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.10);
+
+    position:relative;
+    z-index:2;
+}
+
+
+/* ================= FOTO PAS FOTO ================= */
+
+.kotak-struktur img{
+
+    width:75px !important;
+    height:95px !important;
+
+    min-width:75px !important;
+    min-height:95px !important;
+
+    max-width:75px !important;
+    max-height:95px !important;
+
+    object-fit:cover !important;
+    object-position:center top !important;
+
+    display:block !important;
+
+    margin:0 auto 8px !important;
+
+    padding:0 !important;
+
+    border-radius:5px !important;
+
+    border:2px solid #eeeeee;
+}
+
+
+/* ================= NAMA ================= */
+
+.kotak-struktur h3{
+    color:#6b1022;
+
+    font-size:13px;
+
+    line-height:17px;
+
+    margin:5px 0;
+
+    font-weight:700;
+}
+
+
+/* ================= JABATAN ================= */
+
+.kotak-struktur p{
+    color:#555;
+
+    font-size:11px;
+
+    line-height:15px;
+
+    margin:0;
+}
+
+
+/* ================= LEVEL SEKRETARIS ================= */
+
+.level-satu{
+    display:flex;
+    justify-content:center;
+}
+
+
+/* ================= GARIS TURUN ================= */
+
+.garis-vertikal{
+    width:2px;
+    height:35px;
+
+    background:#6b1022;
+
+    margin:0 auto;
+}
+
+
+/* ================= GARIS HORIZONTAL ================= */
+
+.garis-utama{
+    width:75%;
+    height:2px;
+
+    background:#6b1022;
+
+    margin:0 auto;
+}
+
+
+/* ================= EMPAT PERANGKAT ================= */
+
+.level-empat{
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    justify-items:center;
+}
+
+
+/* ================= TIGA KEPALA DUSUN ================= */
+
+.level-tiga{
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    justify-items:center;
+}
+
+
+/* ================= CABANG ================= */
+
+.cabang-struktur{
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+
+/* GARIS TURUN KE MASING-MASING KOTAK */
+
+.garis-anak{
+    width:2px;
+
+    height:30px;
+
+    background:#6b1022;
+}
+
+
+/* GARIS TIGA KEPALA DUSUN */
+
+.garis-tiga-baru{
+    width:67%;
+}
+
+
+/* JARAK ANTAR BAGIAN */
+
+.jarak-bagan{
+    margin-top:35px;
+}
+
+
+/* ================= EFEK HOVER ================= */
+
+.kotak-struktur:hover{
+    transform:translateY(-4px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+/* =====================================================
+   KALENDER KEGIATAN DESA
+===================================================== */
+
+.kalender-section {
+    padding: 50px;
+}
+
+
+/* JUDUL */
+
+.kalender-section .section-title {
+    color: #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+
+    text-align: left !important;
+
+    margin-bottom: 30px;
+}
+
+.kalender-section .section-title span {
+    color: #a51f3d !important;
+}
+
+
+/* PEMBUNGKUS TABEL */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* TABEL */
+
+table.tabel-kalender {
+
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* JUDUL KOLOM */
+
+table.tabel-kalender thead th {
+
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    padding: 17px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 16px !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* ISI TABEL */
+
+table.tabel-kalender tbody td {
+
+    background: #ffffff !important;
+
+    color: #444444 !important;
+
+    padding: 17px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* KOLOM NOMOR */
+
+table.tabel-kalender th:nth-child(1),
+table.tabel-kalender td:nth-child(1) {
+
+    width: 60px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM TANGGAL */
+
+table.tabel-kalender th:nth-child(2),
+table.tabel-kalender td:nth-child(2) {
+
+    width: 190px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM KEGIATAN */
+
+table.tabel-kalender th:nth-child(3) {
+    text-align: center !important;
+}
+
+table.tabel-kalender td:nth-child(3) {
+    text-align: left !important;
+}
+
+
+/* HOVER */
+
+table.tabel-kalender tbody tr:hover td {
+
+    background: #faf5f6 !important;
+}
+
+
+/* INFORMASI KALENDER */
+
+#kalender-kegiatan .welcome-box h2 {
+
+    color: #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 36px !important;
+
+    font-weight: 700 !important;
+
+    margin-bottom: 25px;
+}
+
+
+#kalender-kegiatan .welcome-box p {
+
+    color: #4b4b4b !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 17px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 2 !important;
+
+    text-align: justify;
+}
+
+
+/* HP */
+
+@media (max-width: 600px) {
+
+    .kalender-section {
+        padding: 30px 15px;
+    }
+
+    .kalender-section .section-title {
+        font-size: 28px !important;
+    }
+
+    #kalender-kegiatan .welcome-box h2 {
+        font-size: 27px !important;
+    }
+
+    table.tabel-kalender {
+        min-width: 750px;
+    }
+
+}
+/* =====================================================
+   TABEL GOTONG ROYONG
+===================================================== */
+
+.gotong-section {
+    padding: 50px;
+}
+
+
+/* JUDUL */
+
+.gotong-section .section-title {
+
+    color: #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+
+    text-align: left !important;
+
+    margin-bottom: 30px;
+}
+
+
+.gotong-section .section-title span {
+
+    color: #a51f3d !important;
+}
+
+
+/* PEMBUNGKUS TABEL */
+
+.gotong-section .table-responsive {
+
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* TABEL */
+
+table.tabel-gotong {
+
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* HEADER TABEL */
+
+table.tabel-gotong thead th {
+
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 16px !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* ISI TABEL */
+
+table.tabel-gotong tbody td {
+
+    background: #ffffff !important;
+
+    color: #444444 !important;
+
+    padding: 20px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* KOLOM NO */
+
+table.tabel-gotong th:nth-child(1),
+table.tabel-gotong td:nth-child(1) {
+
+    width: 60px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM HARI */
+
+table.tabel-gotong th:nth-child(2),
+table.tabel-gotong td:nth-child(2) {
+
+    width: 180px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM KEGIATAN */
+
+table.tabel-gotong th:nth-child(3) {
+
+    width: 260px;
+
+    text-align: center !important;
+}
+
+
+table.tabel-gotong td:nth-child(3) {
+
+    text-align: left !important;
+}
+
+
+/* KOLOM LOKASI */
+
+table.tabel-gotong th:nth-child(4) {
+
+    text-align: center !important;
+}
+
+
+table.tabel-gotong td:nth-child(4) {
+
+    text-align: left !important;
+}
+
+
+/* EFEK HOVER */
+
+table.tabel-gotong tbody tr:hover td {
+
+    background: #faf5f6 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .gotong-section {
+
+        padding: 30px 15px;
+    }
+
+
+    .gotong-section .section-title {
+
+        font-size: 28px !important;
+    }
+
+
+    table.tabel-gotong {
+
+        min-width: 800px;
+    }
+
+}
+/* =====================================================
+   TABEL POSYANDU
+===================================================== */
+
+.posyandu-section {
+    padding: 50px;
+}
+
+
+/* JUDUL */
+
+.posyandu-section .section-title {
+
+    color: #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+
+    text-align: left !important;
+
+    margin-bottom: 30px;
+}
+
+
+.posyandu-section .section-title span {
+
+    color: #a51f3d !important;
+}
+
+
+/* PEMBUNGKUS TABEL */
+
+.posyandu-section .table-responsive {
+
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* TABEL UTAMA */
+
+table.tabel-posyandu {
+
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* HEADER TABEL */
+
+table.tabel-posyandu thead th {
+
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 16px !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* ISI TABEL */
+
+table.tabel-posyandu tbody td {
+
+    background: #ffffff !important;
+
+    color: #444444 !important;
+
+    padding: 20px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* KOLOM NOMOR */
+
+table.tabel-posyandu th:nth-child(1),
+table.tabel-posyandu td:nth-child(1) {
+
+    width: 60px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM WAKTU */
+
+table.tabel-posyandu th:nth-child(2),
+table.tabel-posyandu td:nth-child(2) {
+
+    width: 220px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM KEGIATAN */
+
+table.tabel-posyandu th:nth-child(3) {
+
+    width: 280px;
+
+    text-align: center !important;
+}
+
+table.tabel-posyandu td:nth-child(3) {
+
+    text-align: left !important;
+}
+
+
+/* KOLOM SASARAN */
+
+table.tabel-posyandu th:nth-child(4) {
+
+    text-align: center !important;
+}
+
+table.tabel-posyandu td:nth-child(4) {
+
+    text-align: left !important;
+}
+
+
+/* EFEK HOVER */
+
+table.tabel-posyandu tbody tr:hover td {
+
+    background: #faf5f6 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .posyandu-section {
+
+        padding: 30px 15px;
+    }
+
+
+    .posyandu-section .section-title {
+
+        font-size: 28px !important;
+    }
+
+
+    table.tabel-posyandu {
+
+        min-width: 800px;
+    }
+
+}
+/* =====================================================
+   TABEL MUSYAWARAH DESA
+===================================================== */
+
+.musyawarah-section {
+    padding: 50px;
+}
+
+
+/* JUDUL */
+
+.musyawarah-section .section-title {
+
+    color: #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+
+    text-align: left !important;
+
+    margin-bottom: 30px;
+}
+
+.musyawarah-section .section-title span {
+    color: #a51f3d !important;
+}
+
+
+/* PEMBUNGKUS TABEL */
+
+.musyawarah-section .table-responsive {
+
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* TABEL */
+
+table.tabel-musyawarah {
+
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* HEADER */
+
+table.tabel-musyawarah thead th {
+
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-size: 16px !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* ISI */
+
+table.tabel-musyawarah tbody td {
+
+    background: #ffffff !important;
+
+    color: #444444 !important;
+
+    padding: 20px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* NOMOR */
+
+table.tabel-musyawarah th:nth-child(1),
+table.tabel-musyawarah td:nth-child(1) {
+
+    width: 60px;
+
+    text-align: center !important;
+}
+
+
+/* KEGIATAN */
+
+table.tabel-musyawarah th:nth-child(2),
+table.tabel-musyawarah td:nth-child(2) {
+
+    width: 250px;
+
+    text-align: center !important;
+}
+
+
+/* WAKTU */
+
+table.tabel-musyawarah th:nth-child(3),
+table.tabel-musyawarah td:nth-child(3) {
+
+    width: 220px;
+
+    text-align: center !important;
+}
+
+
+/* KETERANGAN */
+
+table.tabel-musyawarah td:nth-child(4) {
+
+    text-align: left !important;
+}
+
+
+/* HOVER */
+
+table.tabel-musyawarah tbody tr:hover td {
+
+    background: #faf5f6 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .musyawarah-section {
+
+        padding: 30px 15px;
+    }
+
+    .musyawarah-section .section-title {
+
+        font-size: 28px !important;
+    }
+
+    table.tabel-musyawarah {
+
+        min-width: 850px;
+    }
+
+}
+/* =====================================================
+   TABEL PERAYAAN ADAT
+===================================================== */
+
+.adat-section {
+    padding: 50px;
+}
+
+.adat-section .section-title {
+    color: #6b1022 !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 38px !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    margin-bottom: 30px;
+}
+
+.adat-section .section-title span {
+    color: #a51f3d !important;
+}
+
+
+/* PEMBUNGKUS TABEL */
+
+.adat-section .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* TABEL */
+
+table.tabel-adat {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border-spacing: 0 !important;
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+    overflow: visible !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* HEADER */
+
+table.tabel-adat thead th {
+    background: #6b1022 !important;
+    color: #ffffff !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}
+
+
+/* ISI */
+
+table.tabel-adat tbody td {
+    background: #ffffff !important;
+    color: #444444 !important;
+
+    padding: 20px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* NOMOR */
+
+table.tabel-adat th:nth-child(1),
+table.tabel-adat td:nth-child(1) {
+    width: 60px;
+    text-align: center !important;
+}
+
+
+/* NAMA PERAYAAN */
+
+table.tabel-adat th:nth-child(2),
+table.tabel-adat td:nth-child(2) {
+    width: 260px;
+    text-align: center !important;
+}
+
+
+/* WAKTU */
+
+table.tabel-adat th:nth-child(3),
+table.tabel-adat td:nth-child(3) {
+    width: 220px;
+    text-align: center !important;
+}
+
+
+/* KETERANGAN */
+
+table.tabel-adat td:nth-child(4) {
+    text-align: left !important;
+}
+
+
+/* HOVER */
+
+table.tabel-adat tbody tr:hover td {
+    background: #faf5f6 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .adat-section {
+        padding: 30px 15px;
+    }
+
+    .adat-section .section-title {
+        font-size: 28px !important;
+    }
+
+    table.tabel-adat {
+        min-width: 850px;
+    }
+
+}
+/* =====================================================
+   TABEL PENGUMUMAN DESA
+===================================================== */
+
+.pengumuman-section {
+    padding: 50px;
+}
+
+
+/* JUDUL */
+
+.pengumuman-section .section-title {
+
+    color: #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+
+    text-align: left !important;
+
+    margin-bottom: 30px;
+}
+
+
+.pengumuman-section .section-title span {
+
+    color: #a51f3d !important;
+}
+
+
+/* PEMBUNGKUS TABEL */
+
+.pengumuman-section .table-responsive {
+
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* TABEL */
+
+table.tabel-pengumuman {
+
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* HEADER */
+
+table.tabel-pengumuman thead th {
+
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-size: 16px !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* ISI TABEL */
+
+table.tabel-pengumuman tbody td {
+
+    background: #ffffff !important;
+
+    color: #444444 !important;
+
+    padding: 20px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* KOLOM NOMOR */
+
+table.tabel-pengumuman th:nth-child(1),
+table.tabel-pengumuman td:nth-child(1) {
+
+    width: 60px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM PENGUMUMAN */
+
+table.tabel-pengumuman th:nth-child(2),
+table.tabel-pengumuman td:nth-child(2) {
+
+    width: 250px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM WAKTU */
+
+table.tabel-pengumuman th:nth-child(3),
+table.tabel-pengumuman td:nth-child(3) {
+
+    width: 250px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM KETERANGAN */
+
+table.tabel-pengumuman td:nth-child(4) {
+
+    text-align: left !important;
+}
+
+
+/* HOVER */
+
+table.tabel-pengumuman tbody tr:hover td {
+
+    background: #faf5f6 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .pengumuman-section {
+
+        padding: 30px 15px;
+    }
+
+    .pengumuman-section .section-title {
+
+        font-size: 28px !important;
+    }
+
+    table.tabel-pengumuman {
+
+        min-width: 850px;
+    }
+
+}
+/* =====================================================
+   TABEL HARI BESAR
+===================================================== */
+
+.haribesar-section {
+    padding: 50px;
+}
+
+
+/* JUDUL */
+
+.haribesar-section .section-title {
+    color: #6b1022 !important;
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 38px !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    margin-bottom: 30px;
+}
+
+.haribesar-section .section-title span {
+    color: #a51f3d !important;
+}
+
+
+/* PEMBUNGKUS TABEL */
+
+.haribesar-section .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+
+/* TABEL */
+
+table.tabel-haribesar {
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* HEADER */
+
+table.tabel-haribesar thead th {
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-size: 16px !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* ISI TABEL */
+
+table.tabel-haribesar tbody td {
+    background: #ffffff !important;
+
+    color: #444444 !important;
+
+    padding: 20px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* NOMOR */
+
+table.tabel-haribesar th:nth-child(1),
+table.tabel-haribesar td:nth-child(1) {
+    width: 60px;
+    text-align: center !important;
+}
+
+
+/* HARI BESAR */
+
+table.tabel-haribesar th:nth-child(2),
+table.tabel-haribesar td:nth-child(2) {
+    width: 220px;
+    text-align: center !important;
+}
+
+
+/* PELAKSANAAN */
+
+table.tabel-haribesar th:nth-child(3),
+table.tabel-haribesar td:nth-child(3) {
+    width: 180px;
+    text-align: center !important;
+}
+
+
+/* KETERANGAN */
+
+table.tabel-haribesar td:nth-child(4) {
+    text-align: left !important;
+}
+
+
+/* HOVER */
+
+table.tabel-haribesar tbody tr:hover td {
+    background: #faf5f6 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .haribesar-section {
+        padding: 30px 15px;
+    }
+
+    .haribesar-section .section-title {
+        font-size: 28px !important;
+    }
+
+    table.tabel-haribesar {
+        min-width: 800px;
+    }
+
+}
+/* =====================================================
+   HALAMAN LPM
+===================================================== */
+
+.lpm-section {
+    padding: 50px;
+}
+
+
+/* JUDUL */
+
+.lpm-section .section-title {
+
+    color: #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+
+    text-align: left !important;
+
+    margin-bottom: 30px;
+}
+
+
+.lpm-section .section-title span {
+
+    color: #a51f3d !important;
+}
+
+
+/* PEMBUNGKUS TABEL */
+
+.lpm-section .table-responsive {
+
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* TABEL UTAMA */
+
+table.tabel-lpm {
+
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+}
+
+
+/* HEADER TABEL */
+
+table.tabel-lpm thead th {
+
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 16px !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* ISI TABEL */
+
+table.tabel-lpm tbody td {
+
+    background: #ffffff !important;
+
+    color: #444444 !important;
+
+    padding: 20px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+}
+
+
+/* KOLOM NOMOR */
+
+table.tabel-lpm th:nth-child(1),
+table.tabel-lpm td:nth-child(1) {
+
+    width: 70px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM INFORMASI */
+
+table.tabel-lpm th:nth-child(2),
+table.tabel-lpm td:nth-child(2) {
+
+    width: 250px;
+
+    text-align: center !important;
+}
+
+
+/* KOLOM KETERANGAN */
+
+table.tabel-lpm th:nth-child(3) {
+
+    text-align: center !important;
+}
+
+
+table.tabel-lpm td:nth-child(3) {
+
+    text-align: left !important;
+}
+
+
+/* HOVER */
+
+table.tabel-lpm tbody tr:hover td {
+
+    background: #faf5f6 !important;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .lpm-section {
+
+        padding: 30px 15px;
+    }
+
+
+    .lpm-section .section-title {
+
+        font-size: 28px !important;
+    }
+
+
+    table.tabel-lpm {
+
+        min-width: 700px;
+    }
+
+}
+/* =====================================================
+   BAGAN STRUKTUR PERANGKAT DESA
+===================================================== */
+
+.struktur-section {
+    padding: 50px 30px 70px;
+    background: #ffffff;
+    overflow-x: auto;
+}
+
+
+/* JUDUL */
+
+.judul-struktur {
+    text-align: center;
+    color: #6b1022;
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+
+.deskripsi-struktur {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    text-align: center;
+    color: #555;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ================= LEVEL ================= */
+
+.struktur-level {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+
+.level-baris {
+    gap: 20px;
+    min-width: 1000px;
+}
+
+
+/* ================= KOTAK PERANGKAT ================= */
+
+.kotak-perangkat {
+    width: 145px;
+
+    background: #ffffff;
+
+    border: 2px solid #6b1022;
+
+    border-radius: 8px;
+
+    padding: 10px;
+
+    text-align: center;
+
+    font-family: 'Poppins', sans-serif;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.10);
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* ================= FOTO PAS FOTO ================= */
+
+.kotak-perangkat img {
+    width: 90px !important;
+    height: 110px !important;
+
+    max-width: 90px !important;
+
+    object-fit: cover !important;
+
+    object-position: center top;
+
+    display: block;
+
+    margin: 0 auto 10px;
+
+    border-radius: 4px;
+
+    border: 1px solid #ddd;
+}
+
+
+/* ================= JABATAN ================= */
+
+.kotak-perangkat .jabatan {
+    background: #6b1022;
+
+    color: #ffffff;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    padding: 6px 4px;
+
+    margin: 0 -10px 7px;
+}
+
+
+/* ================= NAMA ================= */
+
+.kotak-perangkat .nama {
+    color: #333333;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    min-height: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* =====================================================
+   GARIS STRUKTUR
+===================================================== */
+
+
+/* GARIS VERTIKAL */
+
+.garis-vertikal {
+    width: 2px;
+
+    height: 40px;
+
+    background: #6b1022;
+
+    margin: 0 auto;
+}
+
+
+/* PEMBUNGKUS CABANG */
+
+.kelompok-struktur {
+    position: relative;
+
+    width: max-content;
+
+    min-width: 1000px;
+
+    margin: 0 auto;
+}
+
+
+/* GARIS HORIZONTAL */
+
+.garis-horizontal {
+    position: absolute;
+
+    top: 0;
+
+    left: 8%;
+
+    right: 8%;
+
+    height: 2px;
+
+    background: #6b1022;
+}
+
+
+/* CABANG */
+
+.cabang-struktur {
+    width: 145px;
+
+    position: relative;
+
+    padding-top: 40px;
+}
+
+
+/* GARIS TURUN KE SETIAP KOTAK */
+
+.garis-cabang {
+    position: absolute;
+
+    width: 2px;
+
+    height: 40px;
+
+    background: #6b1022;
+
+    top: 0;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+
+/* ================= DUSUN ================= */
+
+.dusun-row {
+    gap: 80px;
+}
+
+.garis-dusun {
+    left: 27%;
+    right: 27%;
+}
+
+
+/* ================= TOMBOL ================= */
+
+.tombol-kembali {
+    text-align: center;
+
+    margin-top: 60px;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .struktur-section {
+        padding: 35px 15px 60px;
+    }
+
+    .judul-struktur {
+        font-size: 26px;
+    }
+
+    /*
+       Bagan tetap mempertahankan bentuk horizontal.
+       Pengguna dapat menggeser ke samping di HP.
+    */
+
+    .level-baris,
+    .kelompok-struktur {
+        min-width: 1000px;
+    }
+
+}
+/* =====================================================
+   STRUKTUR ORGANISASI PERANGKAT DESA
+===================================================== */
+
+.struktur-section {
+    padding: 50px 25px 70px;
+    background: #ffffff;
+    overflow-x: auto;
+}
+
+
+/* ================= JUDUL ================= */
+
+.judul-struktur {
+    text-align: center;
+    color: #6b1022;
+    font-family: 'Poppins', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+
+.deskripsi-struktur {
+    max-width: 850px;
+    margin: 0 auto 40px;
+
+    text-align: center;
+
+    color: #555;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   LEVEL STRUKTUR
+===================================================== */
+
+.struktur-level {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    position: relative;
+}
+
+
+/* =====================================================
+   KOTAK PERANGKAT
+===================================================== */
+
+.kotak-perangkat {
+    width: 150px;
+
+    background: #ffffff;
+
+    border: 2px solid #6b1022;
+
+    border-radius: 7px;
+
+    padding: 8px;
+
+    text-align: center;
+
+    font-family: 'Poppins', sans-serif;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,.10);
+
+    position: relative;
+
+    z-index: 5;
+}
+
+
+/* =====================================================
+   FOTO PERANGKAT
+===================================================== */
+
+.kotak-perangkat img {
+
+    width: 85px !important;
+
+    height: 105px !important;
+
+    max-width: 85px !important;
+
+    min-width: 85px !important;
+
+    object-fit: cover !important;
+
+    object-position: center top !important;
+
+    display: block !important;
+
+    margin: 0 auto 8px !important;
+
+    border-radius: 3px !important;
+
+    border: 1px solid #dddddd;
+}
+
+
+/* =====================================================
+   JABATAN
+===================================================== */
+
+.kotak-perangkat .jabatan {
+
+    background: #6b1022;
+
+    color: #ffffff;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    padding: 6px 4px;
+
+    margin: 0 -8px 6px;
+}
+
+
+/* =====================================================
+   NAMA
+===================================================== */
+
+.kotak-perangkat .nama {
+
+    color: #333333;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    min-height: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+
+/* =====================================================
+   GARIS VERTIKAL
+===================================================== */
+
+.garis-vertikal {
+
+    width: 2px;
+
+    height: 35px;
+
+    background: #6b1022;
+
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   KELOMPOK STRUKTUR
+===================================================== */
+
+.kelompok-struktur {
+
+    position: relative;
+
+    width: max-content;
+
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   BARIS KAUR DAN KASI
+===================================================== */
+
+.level-baris {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: flex-start;
+
+    gap: 35px;
+}
+
+
+/* =====================================================
+   CABANG
+===================================================== */
+
+.cabang-struktur {
+
+    width: 150px;
+
+    position: relative;
+
+    padding-top: 35px;
+}
+
+
+/* GARIS TURUN */
+
+.garis-cabang {
+
+    position: absolute;
+
+    width: 2px;
+
+    height: 35px;
+
+    background: #6b1022;
+
+    top: 0;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+
+/* =====================================================
+   GARIS HORIZONTAL KAUR / KASI
+===================================================== */
+
+.struktur-kaur-kasi .garis-horizontal {
+
+    position: absolute;
+
+    height: 2px;
+
+    background: #6b1022;
+
+    top: 0;
+
+    /*
+       Menghubungkan titik tengah kotak pertama
+       sampai titik tengah kotak terakhir
+    */
+
+    left: 75px;
+
+    right: 75px;
+}
+
+
+/* =====================================================
+   BAGIAN KEPALA DUSUN
+===================================================== */
+
+.garis-ke-dusun {
+
+    margin-top: 30px;
+}
+
+
+.dusun-row {
+
+    gap: 70px;
+}
+
+
+.struktur-dusun .garis-horizontal {
+
+    position: absolute;
+
+    height: 2px;
+
+    background: #6b1022;
+
+    top: 0;
+
+    left: 75px;
+
+    right: 75px;
+}
+
+
+/* =====================================================
+   TOMBOL KEMBALI
+===================================================== */
+
+.tombol-kembali {
+
+    text-align: center;
+
+    margin-top: 60px;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .struktur-section {
+
+        padding: 35px 15px 60px;
+    }
+
+
+    .judul-struktur {
+
+        font-size: 25px;
+    }
+
+
+    .deskripsi-struktur {
+
+        font-size: 13px;
+    }
+
+
+    /*
+       Bagan tetap horizontal.
+       Pada layar HP dapat digeser ke samping.
+    */
+
+    .struktur-kaur-kasi,
+    .struktur-dusun {
+
+        min-width: max-content;
+    }
+
+}
+/* =====================================================
+   HALAMAN PIK-R
+===================================================== */
+
+.pikr-section {
+
+    padding: 50px;
+
+}
+
+
+/* ================= JUDUL ================= */
+
+.pikr-section .section-title {
+
+    color: #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 38px !important;
+
+    font-weight: 700 !important;
+
+    text-align: left !important;
+
+    margin-bottom: 30px;
+
+}
+
+
+.pikr-section .section-title span {
+
+    color: #a51f3d !important;
+
+}
+
+
+/* ================= PEMBUNGKUS TABEL ================= */
+
+.pikr-section .table-responsive {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+}
+
+
+/* ================= TABEL UTAMA ================= */
+
+table.tabel-pikr {
+
+    width: 100% !important;
+
+    border-collapse: collapse !important;
+
+    border-spacing: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid #6b1022 !important;
+
+    border-radius: 0 !important;
+
+    overflow: visible !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+
+}
+
+
+/* ================= HEADER TABEL ================= */
+
+table.tabel-pikr thead th {
+
+    background: #6b1022 !important;
+
+    color: #ffffff !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #ffffff !important;
+
+    text-align: center !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 16px !important;
+
+    font-weight: 700 !important;
+
+}
+
+
+/* ================= ISI TABEL ================= */
+
+table.tabel-pikr tbody td {
+
+    background: #ffffff !important;
+
+    color: #444444 !important;
+
+    padding: 18px 15px !important;
+
+    border: 1px solid #6b1022 !important;
+
+    font-family: 'Poppins', sans-serif !important;
+
+    font-size: 15px !important;
+
+    font-weight: 400 !important;
+
+    line-height: 1.7 !important;
+
+    vertical-align: middle !important;
+
+}
+
+
+/* ================= KOLOM NOMOR ================= */
+
+table.tabel-pikr th:nth-child(1),
+table.tabel-pikr td:nth-child(1) {
+
+    width: 70px;
+
+    text-align: center !important;
+
+}
+
+
+/* ================= KOLOM INFORMASI ================= */
+
+table.tabel-pikr th:nth-child(2),
+table.tabel-pikr td:nth-child(2) {
+
+    width: 230px;
+
+    text-align: center !important;
+
+}
+
+
+/* ================= KOLOM KETERANGAN ================= */
+
+table.tabel-pikr th:nth-child(3) {
+
+    text-align: center !important;
+
+}
+
+
+table.tabel-pikr td:nth-child(3) {
+
+    text-align: left !important;
+
+}
+
+
+/* ================= HOVER ================= */
+
+table.tabel-pikr tbody tr:hover td {
+
+    background: #faf5f6 !important;
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 600px) {
+
+    .pikr-section {
+
+        padding: 30px 15px;
+
+    }
+
+
+    .pikr-section .section-title {
+
+        font-size: 28px !important;
+
+    }
+
+
+    table.tabel-pikr {
+
+        min-width: 700px;
+
+    }
+
+}
+  /*=================================================
+        STRUKTUR ORGANISASI DESA
+=================================================*/
+
+.struktur-organisasi{
+    width:100%;
+    padding:60px 20px;
+
+    box-sizing:border-box;
+
+    overflow-x:auto;
+    overflow-y:visible;
+}
+
+.judul-struktur{
+
+    text-align:center;
+
+    font-size:46px;
+
+    color:#7a1025;
+
+    margin-bottom:60px;
+
+    font-weight:700;
+
+}
+
+.struktur-wrapper{
+
+    width:100%;
+
+    max-width:1500px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+/* LEVEL */
+
+.struktur-level{
+
+    display:flex;
+
+    justify-content:center;
+
+    width:100%;
+
+}
+
+/* GARIS */
+
+.garis-vertikal{
+
+    width:4px;
+
+    height:45px;
+
+    background:#7a1025;
+
+}
+
+.garis-horizontal{
+
+    width:78%;
+
+    height:4px;
+
+    background:#7a1025;
+
+}
+
+/* BARIS KAUR */
+
+.level-baris{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-evenly;
+
+    align-items:flex-start;
+
+    margin-top:25px;
+
+}
+
+/* CABANG */
+
+.cabang-struktur{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.garis-cabang{
+
+    width:4px;
+
+    height:35px;
+
+    background:#7a1025;
+
+}
+
+/* BARIS DUSUN */
+
+.dusun-row{
+
+    width:78%;
+
+    display:flex;
+
+    justify-content:space-evenly;
+
+    margin-top:25px;
+
+}
+/*=================================================
+        KOTAK PERANGKAT DESA
+=================================================*/
+
+.kotak-struktur{
+
+    width:240px;
+
+    min-height:300px;
+
+    background:#ffffff;
+
+    border:3px solid #7a1025;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+
+    transition:.3s;
+
+}
+
+.kotak-struktur:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+
+/* FOTO */
+
+.kotak-struktur img{
+
+    width:120px;
+
+    height:150px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+    border:4px solid #f3f3f3;
+
+    margin-bottom:18px;
+
+}
+
+
+/* JABATAN */
+
+.kotak-struktur h3{
+
+    font-size:22px;
+
+    color:#7a1025;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    line-height:1.3;
+
+}
+
+
+/* NAMA */
+
+.kotak-struktur p{
+
+    font-size:18px;
+
+    color:#333;
+
+    font-weight:500;
+
+    line-height:1.5;
+
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+
+.level-baris{
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+}
+
+.dusun-row{
+
+    flex-wrap:wrap;
+
+    gap:30px;
+
+}
+
+}
+
+
+@media(max-width:768px){
+
+.kotak-struktur{
+
+    width:210px;
+
+}
+
+.kotak-struktur img{
+
+    width:100px;
+
+    height:130px;
+
+}
+
+.judul-struktur{
+
+    font-size:34px;
+
+}
+
+}
+/*=================================================
+        GARIS PENGHUBUNG STRUKTUR
+=================================================*/
+
+/* ===== KAUR & KASI ===== */
+
+.level-baris{
+
+    position:relative;
+
+}
+
+.level-baris::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:12%;
+
+    width:76%;
+
+    height:4px;
+
+    background:#7a1025;
+
+}
+
+.cabang-struktur{
+
+    position:relative;
+
+    padding-top:35px;
+
+}
+
+.cabang-struktur::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:4px;
+
+    height:35px;
+
+    background:#7a1025;
+
+}
+
+
+/* ===== KEPALA DUSUN ===== */
+
+.dusun-row{
+
+    position:relative;
+
+}
+
+.dusun-row::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:17%;
+
+    width:66%;
+
+    height:4px;
+
+    background:#7a1025;
+
+}
+
+.dusun-row .cabang-struktur{
+
+    padding-top:35px;
+
+}
+
+.dusun-row .cabang-struktur::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:4px;
+
+    height:35px;
+
+    background:#7a1025;
+
+}
+
+
+/* ===== GARIS TENGAH ===== */
+
+.garis-vertikal{
+
+    width:4px;
+
+    height:45px;
+
+    background:#7a1025;
+
+}
+
+.garis-horizontal{
+
+    width:76%;
+
+    height:4px;
+
+    background:#7a1025;
+
+}
+
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:1200px){
+
+.level-baris::before,
+
+.dusun-row::before{
+
+    display:none;
+
+}
+
+.cabang-struktur::before{
+
+    display:none;
+
+}
+
+}
+/* ==========================================================
+   BAGAN STRUKTUR BPD
+========================================================== */
+
+.struktur-bpd {
+
+    width: 100%;
+
+    padding: 50px 30px 70px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* ==========================================================
+   JUDUL BPD
+========================================================== */
+
+.judul-struktur-bpd {
+
+    text-align: center;
+
+    color: #7a1025;
+
+    font-size: 32px;
+
+    font-weight: 800;
+
+    margin-bottom: 60px;
+
+}
+
+
+/* ==========================================================
+   WRAPPER BAGAN
+========================================================== */
+
+.bagan-bpd {
+
+    width: 100%;
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+/* ==========================================================
+   KOTAK BPD
+========================================================== */
+
+.kotak-bpd {
+
+    width: 260px;
+
+    min-height: 120px;
+
+    background: #ffffff;
+
+    border: 3px solid #7a1025;
+
+    border-radius: 18px;
+
+    padding: 25px 20px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+/* ==========================================================
+   JABATAN
+========================================================== */
+
+.kotak-bpd h3 {
+
+    color: #7a1025;
+
+    font-size: 20px;
+
+    font-weight: 800;
+
+    margin: 0 0 12px;
+
+}
+
+
+/* ==========================================================
+   NAMA
+========================================================== */
+
+.kotak-bpd p {
+
+    color: #333333;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    margin: 0;
+
+}
+
+
+/* ==========================================================
+   KETUA BPD
+========================================================== */
+
+.bpd-ketua {
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+
+/* ==========================================================
+   GARIS KETUA KE TENGAH
+========================================================== */
+
+.bpd-garis-ketua {
+
+    width: 4px;
+
+    height: 55px;
+
+    background: #7a1025;
+
+}
+
+
+/* ==========================================================
+   LEVEL WAKIL & SEKRETARIS
+========================================================== */
+
+.bpd-level-tengah {
+
+    width: 80%;
+
+    max-width: 700px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 120px;
+
+    position: relative;
+
+}
+
+
+/* ==========================================================
+   CABANG
+========================================================== */
+
+.bpd-cabang {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    position: relative;
+
+}
+
+
+/* ==========================================================
+   GARIS CABANG
+========================================================== */
+
+.bpd-garis-cabang {
+
+    width: 4px;
+
+    height: 40px;
+
+    background: #7a1025;
+
+}
+
+
+/* ==========================================================
+   GARIS MENUJU ANGGOTA
+========================================================== */
+
+.bpd-garis-anggota {
+
+    width: 80%;
+
+    max-width: 700px;
+
+    height: 70px;
+
+    position: relative;
+
+}
+
+
+/* Garis vertikal */
+
+.bpd-garis-anggota-vertikal {
+
+    position: absolute;
+
+    left: 50%;
+
+    top: 0;
+
+    transform: translateX(-50%);
+
+    width: 4px;
+
+    height: 35px;
+
+    background: #7a1025;
+
+}
+
+
+/* Garis horizontal */
+
+.bpd-garis-anggota-horizontal {
+
+    position: absolute;
+
+    left: 25%;
+
+    top: 35px;
+
+    width: 50%;
+
+    height: 4px;
+
+    background: #7a1025;
+
+}
+
+
+/* ==========================================================
+   ANGGOTA
+========================================================== */
+
+.bpd-level-anggota {
+
+    width: 70%;
+
+    max-width: 650px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 120px;
+
+}
+
+
+/* ==========================================================
+   TOMBOL KEMBALI
+========================================================== */
+
+.tombol-kembali-bpd {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 60px;
+
+}
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 768px) {
+
+    .struktur-bpd {
+
+        padding: 35px 15px 50px;
+
+    }
+
+
+    .judul-struktur-bpd {
+
+        font-size: 25px;
+
+        margin-bottom: 40px;
+
+    }
+
+
+    .bpd-level-tengah {
+
+        width: 100%;
+
+        gap: 25px;
+
+    }
+
+
+    .bpd-level-anggota {
+
+        width: 100%;
+
+        gap: 25px;
+
+    }
+
+
+    .bpd-garis-anggota {
+
+        width: 100%;
+
+    }
+
+
+    .bpd-garis-anggota-horizontal {
+
+        left: 25%;
+
+        width: 50%;
+
+    }
+
+
+    .kotak-bpd {
+
+        width: 210px;
+
+        min-height: 110px;
+
+        padding: 20px 12px;
+
+    }
+
+
+    .kotak-bpd h3 {
+
+        font-size: 16px;
+
+    }
+
+
+    .kotak-bpd p {
+
+        font-size: 15px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   HP KECIL
+========================================================== */
+
+@media (max-width: 500px) {
+
+    .bpd-level-tengah {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+    }
+
+
+    .bpd-level-anggota {
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+
+    }
+
+
+    .bpd-level-tengah .bpd-cabang + .bpd-cabang {
+
+        margin-top: 25px;
+
+    }
+
+
+    .bpd-level-anggota .bpd-cabang + .bpd-cabang {
+
+        margin-top: 25px;
+
+    }
+
+
+    .bpd-garis-anggota {
+
+        display: none;
+
+    }
+
+}
+/*==================================================
+            STRUKTUR PKK
+==================================================*/
+
+.struktur-pkk{
+
+    width:100%;
+
+    padding:60px 30px;
+
+}
+
+.judul-pkk{
+
+    text-align:center;
+
+    font-size:46px;
+
+    color:#6b1022;
+
+    font-weight:800;
+
+    margin-bottom:60px;
+
+}
+
+.pkk-wrapper{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.pkk-level{
+
+    display:flex;
+
+    justify-content:center;
+
+    width:100%;
+
+}
+
+.pkk-box{
+
+    width:300px;
+
+    background:#ffffff;
+
+    border:3px solid #6b1022;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.pkk-box h3{
+
+    color:#6b1022;
+
+    font-size:22px;
+
+    margin-bottom:10px;
+
+}
+
+.pkk-box p{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+.pkk-box span{
+
+    display:block;
+
+    margin-top:8px;
+
+    color:#777;
+
+    font-size:15px;
+
+}
+
+.garis-pkk{
+
+    width:4px;
+
+    height:40px;
+
+    background:#6b1022;
+
+    margin:0 auto;
+
+}
+
+.pengurus-harian{
+
+    position:relative;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,300px);
+
+    gap:40px;
+
+    margin-top:20px;
+
+}
+
+.pengurus-harian::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:700px;
+
+    height:4px;
+
+    background:#6b1022;
+
+}
+
+.pengurus-harian .pkk-box{
+
+    position:relative;
+
+}
+
+.pengurus-harian .pkk-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:4px;
+
+    height:20px;
+
+    background:#6b1022;
+
+    top:-20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+
+.tempat-pokja{
+
+    margin-top:60px;
+
+    width:100%;
+
+    border:2px dashed #6b1022;
+
+    border-radius:12px;
+
+    padding:25px;
+
+    text-align:center;
+
+}
+
+.tempat-pokja h2{
+
+    color:#6b1022;
+
+    margin-bottom:10px;
+
+}
+
+.tempat-pokja p{
+
+    color:#666;
+
+}
+/*=========================================
+            POKJA PKK
+==========================================*/
+
+.pokja-grid{
+
+    width:100%;
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+    margin-top:50px;
+
+}
+
+.pokja-box{
+
+    background:#ffffff;
+
+    border:3px solid #6b1022;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.pokja-box h2{
+
+    text-align:center;
+
+    color:#6b1022;
+
+    margin-bottom:20px;
+
+    font-size:28px;
+
+}
+
+.tabel-pokja{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.tabel-pokja th{
+
+    background:#6b1022;
+
+    color:white;
+
+    padding:12px;
+
+    border:2px solid #6b1022;
+
+}
+
+.tabel-pokja td{
+
+    padding:10px;
+
+    border:2px solid #6b1022;
+
+}
+
+.tabel-pokja tr:nth-child(even){
+
+    background:#f7f7f7;
+
+}
+
+@media(max-width:900px){
+
+.pokja-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*=========================================
+        TOMBOL KEMBALI
+==========================================*/
+
+.btn-kembali{
+
+    width:100%;
+
+    text-align:center;
+
+    margin-top:60px;
+
+    margin-bottom:50px;
+
+}
+
+.btn-kembali .btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:#6b1022;
+
+    color:#ffffff;
+
+    padding:14px 28px;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.btn-kembali .btn:hover{
+
+    background:#8b1b34;
+
+    transform:translateY(-3px);
+
+}
+/*=========================================
+            TABEL PKK
+=========================================*/
+
+.pkk-table-section{
+
+    width:100%;
+
+    padding:60px 40px;
+
+}
+
+.tabel-pkk{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    overflow:hidden;
+
+    border-radius:12px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+}
+
+.tabel-pkk th{
+
+    background:#6b1022;
+
+    color:#fff;
+
+    padding:15px;
+
+    font-size:18px;
+
+    text-align:center;
+
+    border:1px solid #ffffff;
+
+}
+
+.tabel-pkk td{
+
+    border:1px solid #b54b5c;
+
+    padding:14px;
+
+    font-size:17px;
+
+}
+
+.tabel-pkk tbody tr:nth-child(even){
+
+    background:#fafafa;
+
+}
+
+.tabel-pkk tbody tr:hover{
+
+    background:#f8ecef;
+
+}
+
+.judul-bagian td{
+
+    background:#8b1d33 !important;
+
+    color:#fff !important;
+
+    font-weight:700;
+
+    text-align:center;
+
+    font-size:19px;
+
+}
+/*=================================================
+        TABEL POTENSI PERIKANAN
+=================================================*/
+
+.tabel-perikanan{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-top:30px;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.tabel-perikanan thead{
+
+    background:#7a1025;
+
+}
+
+.tabel-perikanan th{
+
+    color:#fff;
+
+    padding:18px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.tabel-perikanan td{
+
+    padding:18px;
+
+    border:1px solid #e5e5e5;
+
+    text-align:center;
+
+    font-size:17px;
+
+    color:#333;
+
+    vertical-align:middle;
+
+}
+
+.tabel-perikanan tbody tr:nth-child(even){
+
+    background:#fafafa;
+
+}
+
+.tabel-perikanan tbody tr:hover{
+
+    background:#f8eef2;
+
+    transition:.3s;
+
+}
+.qr-instagram img{
+
+    width:220px;
+
+    height:220px;
+
+    border:5px solid #7a1025;
+
+    border-radius:15px;
+
+}
+/* =====================================================
+   PROFIL WISATA
+===================================================== */
+
+.profil-wisata {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 60px 30px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* ================= BOX WISATA ================= */
+
+.wisata-box {
+
+    background: #ffffff;
+
+    border-top: 6px solid #7a1025;
+
+    border-radius: 25px;
+
+    padding: 40px;
+
+    margin-bottom: 35px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    text-align: center;
+
+}
+
+
+/* ================= ICON ================= */
+
+.wisata-icon {
+
+    width: 70px;
+
+    height: 70px;
+
+    margin: 0 auto 20px;
+
+    background: #9d1f3d;
+
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 30px;
+
+}
+
+
+/* ================= JUDUL ================= */
+
+.wisata-box h2 {
+
+    color: #7a1025;
+
+    font-size: 28px;
+
+    font-weight: 800;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* ================= DESKRIPSI ================= */
+
+.wisata-box p {
+
+    color: #444;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+}
+
+
+/* ================= GALERI ================= */
+
+.galeri-wisata {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+
+    margin-top: 25px;
+
+}
+
+
+.galeri-wisata img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.12);
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    .profil-wisata {
+
+        padding: 40px 15px;
+
+    }
+
+
+    .wisata-box {
+
+        padding: 30px 20px;
+
+    }
+
+
+    .galeri-wisata {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .galeri-wisata img {
+
+        height: 250px;
+
+    }
+
+}
+/* =====================================================
+   DESTINASI WISATA
+===================================================== */
+
+.wisata-intro {
+
+    text-align: center;
+
+    max-width: 900px;
+
+    margin: 0 auto 40px;
+
+}
+
+
+/* =====================================================
+   KARTU DESTINASI
+===================================================== */
+
+.destinasi-wisata {
+
+    display: grid;
+
+    grid-template-columns: 350px 1fr;
+
+    gap: 35px;
+
+    align-items: center;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    margin-top: 30px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+
+    text-align: left;
+
+}
+
+
+/* =====================================================
+   FOTO DESTINASI
+===================================================== */
+
+.destinasi-wisata img {
+
+    width: 100%;
+
+    height: 260px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+}
+
+
+/* =====================================================
+   JUDUL DESTINASI
+===================================================== */
+
+.destinasi-content h3 {
+
+    color: #7a1025;
+
+    font-size: 25px;
+
+    font-weight: 800;
+
+    margin-bottom: 15px;
+
+}
+
+
+.destinasi-content h3 i {
+
+    margin-right: 8px;
+
+}
+
+
+/* =====================================================
+   DESKRIPSI
+===================================================== */
+
+.destinasi-content p {
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    color: #444;
+
+    margin: 0;
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .destinasi-wisata {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+        padding: 20px;
+
+    }
+
+
+    .destinasi-wisata img {
+
+        height: 250px;
+
+    }
+
+
+    .destinasi-content h3 {
+
+        font-size: 22px;
+
+    }
+
+}
+/* =================================================
+   DESKRIPSI WISATA
+================================================= */
+
+.deskripsi-wisata {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.deskripsi-wisata p {
+    text-align: justify;
+    text-justify: inter-word;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+/* Judul tetap di tengah */
+
+.wisata-box h2 {
+    text-align: center;
+}
+
+/* Ikon tetap di tengah */
+
+.wisata-icon {
+    text-align: center;
+}
+/* =================================================
+   FOTO UMKM DESA
+================================================= */
+
+.official-item img {
+    display: block;
+    width: 80%;
+    max-width: 650px;
+    height: 350px;
+    object-fit: cover;
+    margin: 0 auto 20px auto;
+    border-radius: 15px;
+}
+
+/* =========================================================
+   FIX FINAL GARIS STRUKTUR ORGANISASI DESA
+   GARIS HARUS BENAR-BENAR TERHUBUNG
+   ========================================================= */
+
+
+/* =========================================================
+   WRAPPER BAGAN
+   ========================================================= */
+
+.struktur-wrapper{
+    width:1100px !important;
+    max-width:none !important;
+    margin:0 auto !important;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+
+/* =========================================================
+   GARIS VERTIKAL DARI SEKRETARIS
+   ========================================================= */
+
+.struktur-wrapper > .garis-vertikal,
+.struktur-wrapper .struktur-level > .garis-vertikal{
+    width:4px !important;
+    height:45px !important;
+    background:#7a1025 !important;
+    margin:0 !important;
+    padding:0 !important;
+}
+
+
+/* =========================================================
+   BARIS KAUR & KASI
+   4 KOLOM
+   ========================================================= */
+
+.level-baris{
+    position:relative !important;
+
+    width:1100px !important;
+
+    display:grid !important;
+    grid-template-columns:repeat(4, 1fr) !important;
+
+    justify-items:center !important;
+    align-items:start !important;
+
+    margin-top:0 !important;
+    margin-bottom:0 !important;
+
+    padding:0 !important;
+    gap:0 !important;
+}
+
+
+/* =========================================================
+   GARIS HORIZONTAL KAUR & KASI
+
+   Tepat dari tengah kartu pertama
+   sampai tengah kartu keempat
+   ========================================================= */
+
+.level-baris::before{
+    content:"" !important;
+
+    position:absolute !important;
+
+    top:0 !important;
+
+    left:12.5% !important;
+    right:12.5% !important;
+
+    width:auto !important;
+
+    height:4px !important;
+
+    background:#7a1025 !important;
+
+    display:block !important;
+
+    z-index:0 !important;
+}
+
+
+/* =========================================================
+   CABANG KAUR & KASI
+   ========================================================= */
+
+.level-baris > .cabang-struktur{
+    width:240px !important;
+    min-width:240px !important;
+
+    position:relative !important;
+
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+
+    padding-top:35px !important;
+
+    margin:0 !important;
+
+    box-sizing:border-box !important;
+
+    z-index:1 !important;
+}
+
+
+/* =========================================================
+   GARIS VERTIKAL SETIAP KAUR / KASI
+   ========================================================= */
+
+.level-baris > .cabang-struktur::before{
+    content:"" !important;
+
+    position:absolute !important;
+
+    top:0 !important;
+    left:50% !important;
+
+    transform:translateX(-50%) !important;
+
+    width:4px !important;
+    height:35px !important;
+
+    background:#7a1025 !important;
+
+    display:block !important;
+
+    z-index:1 !important;
+}
+
+
+/* =========================================================
+   JARAK ANTARA BARIS KAUR DAN GARIS MENUJU DUSUN
+   ========================================================= */
+
+.garis-ke-dusun{
+    width:4px !important;
+    height:45px !important;
+
+    background:#7a1025 !important;
+
+    margin:0 !important;
+    padding:0 !important;
+}
+
+
+/* =========================================================
+   BARIS KEPALA DUSUN
+   3 KOLOM
+   ========================================================= */
+
+.dusun-row{
+    position:relative !important;
+
+    width:900px !important;
+
+    display:grid !important;
+    grid-template-columns:repeat(3, 1fr) !important;
+
+    justify-items:center !important;
+    align-items:start !important;
+
+    margin:0 !important;
+    padding:0 !important;
+
+    gap:0 !important;
+}
+
+
+/* =========================================================
+   GARIS HORIZONTAL KEPALA DUSUN
+
+   Tepat dari tengah Dusun I
+   sampai tengah Dusun III
+   ========================================================= */
+
+.dusun-row::before{
+    content:"" !important;
+
+    position:absolute !important;
+
+    top:0 !important;
+
+    left:16.6667% !important;
+    right:16.6667% !important;
+
+    width:auto !important;
+
+    height:4px !important;
+
+    background:#7a1025 !important;
+
+    display:block !important;
+
+    z-index:0 !important;
+}
+
+
+/* =========================================================
+   CABANG KEPALA DUSUN
+   ========================================================= */
+
+.dusun-row > .cabang-struktur{
+    width:240px !important;
+    min-width:240px !important;
+
+    position:relative !important;
+
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+
+    padding-top:35px !important;
+
+    margin:0 !important;
+
+    box-sizing:border-box !important;
+
+    z-index:1 !important;
+}
+
+
+/* =========================================================
+   GARIS VERTIKAL KE KEPALA DUSUN
+   ========================================================= */
+
+.dusun-row > .cabang-struktur::before{
+    content:"" !important;
+
+    position:absolute !important;
+
+    top:0 !important;
+    left:50% !important;
+
+    transform:translateX(-50%) !important;
+
+    width:4px !important;
+    height:35px !important;
+
+    background:#7a1025 !important;
+
+    display:block !important;
+
+    z-index:1 !important;
+}
+
+
+/* =========================================================
+   KARTU
+   ========================================================= */
+
+.kotak-struktur{
+    position:relative !important;
+    z-index:2 !important;
+}
+
+
+/* =========================================================
+   MATIKAN GARIS LAMA YANG MENGGANGGU
+   ========================================================= */
+
+.struktur-wrapper .garis-horizontal{
+    display:none !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   Tetap pertahankan bagan horizontal.
+   Pada layar kecil tinggal scroll ke samping.
+   ========================================================= */
+
+@media(max-width:1200px){
+
+    .struktur-organisasi,
+    .struktur-section{
+        overflow-x:auto !important;
+    }
+
+    .struktur-wrapper{
+        width:1100px !important;
+        min-width:1100px !important;
+    }
+
+    .level-baris{
+        width:1100px !important;
+        min-width:1100px !important;
+    }
+
+    .dusun-row{
+        width:900px !important;
+        min-width:900px !important;
+    }
+
+    /* JANGAN sembunyikan garis */
+    .level-baris::before,
+    .dusun-row::before,
+    .cabang-struktur::before{
+        display:block !important;
+    }
+}
+
+
+/* =========================================================
+   HP
+   ========================================================= */
+
+@media(max-width:768px){
+
+    .struktur-wrapper{
+        width:1100px !important;
+        min-width:1100px !important;
+    }
+
+    .level-baris{
+        width:1100px !important;
+        min-width:1100px !important;
+    }
+
+    .dusun-row{
+        width:900px !important;
+        min-width:900px !important;
+    }
+}
+
+/* ==========================================================
+   BPD DESA HUTA GURGUR
+   STRUKTUR VERTIKAL
+========================================================== */
+
+.bpd-section {
+    width: 100%;
+    padding: 40px 20px 80px;
+    box-sizing: border-box;
+}
+
+.bpd-section .judul-struktur {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.bpd-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* ==========================================================
+   KARTU
+========================================================== */
+
+.bpd-card {
+    width: 330px;
+    min-height: 190px;
+
+    background: #ffffff;
+
+    border: 3px solid #7a1025;
+    border-radius: 20px;
+
+    padding: 35px 25px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+
+    position: relative;
+    z-index: 2;
+}
+
+.bpd-card h3 {
+    margin: 0 0 15px;
+
+    color: #7a1025;
+
+    font-size: 25px;
+    font-weight: 800;
+
+    line-height: 1.3;
+}
+
+.bpd-card p {
+    margin: 0;
+
+    color: #333;
+
+    font-size: 21px;
+    font-weight: 500;
+
+    line-height: 1.5;
+}
+
+
+/* ==========================================================
+   KETUA BPD
+========================================================== */
+
+.bpd-ketua {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* ==========================================================
+   GARIS KETUA KE BARIS WAKIL & SEKRETARIS
+========================================================== */
+
+.bpd-line-ketua {
+    width: 4px;
+    height: 60px;
+
+    background: #7a1025;
+
+    flex-shrink: 0;
+}
+
+
+/* ==========================================================
+   BARIS WAKIL & SEKRETARIS
+========================================================== */
+
+.bpd-middle {
+    width: 760px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    position: relative;
+
+    padding-top: 40px;
+}
+
+
+/* Garis horizontal */
+
+.bpd-middle::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+
+    height: 4px;
+
+    background: #7a1025;
+}
+
+
+
+/* ==========================================================
+   GARIS VERTIKAL KETUA BPD KE TENGAH
+========================================================== */
+
+.bpd-middle::after {
+    content: "";
+
+    position: absolute;
+
+    top: -60px;
+    left: 50%;
+
+    width: 4px;
+    height: 60px;
+
+    background: #7a1025;
+
+    transform: translateX(-50%);
+
+    z-index: 5;
+}
+
+/* ==========================================================
+   CABANG WAKIL & SEKRETARIS
+========================================================== */
+
+.bpd-branch {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+}
+
+
+/* Garis turun ke masing-masing kotak */
+
+.bpd-branch-line {
+    position: absolute;
+
+    top: -40px;
+    left: 50%;
+
+    width: 4px;
+    height: 40px;
+
+    background: #7a1025;
+
+    transform: translateX(-50%);
+}
+
+
+/* ==========================================================
+   GARIS DARI WAKIL & SEKRETARIS MENUJU ANGGOTA
+========================================================== */
+
+/* Garis vertikal dari tengah baris Wakil/Sekretaris */
+.bpd-line-anggota {
+    width: 4px;
+    height: 90px;
+    background: #7a1025;
+
+    margin: 0 auto;
+
+    flex-shrink: 0;
+    position: relative;
+    z-index: 10;
+}
+
+
+/* ==========================================================
+   GARIS HORIZONTAL DI ATAS ANGGOTA
+========================================================== */
+
+.bpd-member-line {
+    width: 500px;
+    height: 4px;
+
+    background: #7a1025;
+
+    margin: 0 auto;
+
+    position: relative;
+    z-index: 10;
+}
+
+
+/* ==========================================================
+   CONTAINER ANGGOTA
+========================================================== */
+
+.bpd-members {
+    width: 760px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 50px;
+
+    padding-top: 40px;
+
+    position: relative;
+}
+
+
+/* ==========================================================
+   KOLOM ANGGOTA
+========================================================== */
+
+.bpd-member {
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+}
+
+
+/* ==========================================================
+   GARIS VERTIKAL KE ANGGOTA
+========================================================== */
+
+.bpd-member-connector {
+
+    position: absolute;
+
+    top: -40px;
+    left: 50%;
+
+    width: 4px;
+    height: 40px;
+
+    background: #7a1025;
+
+    transform: translateX(-50%);
+
+    z-index: 10;
+}
+
+
+/* ==========================================================
+   KARTU ANGGOTA
+========================================================== */
+
+.bpd-member .bpd-card {
+    position: relative;
+    z-index: 2;
+}
+
+/* ==========================================================
+   TABLET
+========================================================== */
+
+@media (max-width: 1000px) {
+
+    .bpd-middle,
+    .bpd-members {
+        width: 700px;
+    }
+
+    .bpd-card {
+        width: 300px;
+    }
+
+}
+
+
+/* ==========================================================
+   MOBILE
+========================================================== */
+
+@media (max-width: 700px) {
+
+    .bpd-section {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .bpd-middle,
+    .bpd-members {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 60px;
+    }
+
+    .bpd-middle {
+        padding-top: 0;
+    }
+
+    .bpd-middle::before,
+    .bpd-middle::after {
+        display: none;
+    }
+
+    .bpd-branch-line {
+        display: none;
+    }
+
+    .bpd-member-line {
+        display: none;
+    }
+
+
+    .bpd-card {
+        width: min(330px, 90%);
+    }
+
+}
+
+/* ==========================================================
+   PERBAIKAN FINAL
+   STRUKTUR PEMERINTAH DESA
+========================================================== */
+
+/* ================= AREA UTAMA ================= */
+
+.struktur-organisasi {
+    width: 100%;
+    padding: 40px 30px 80px;
+
+    box-sizing: border-box;
+
+    /* PENTING: jangan hidden */
+    overflow-x: auto;
+    overflow-y: visible;
+}
+
+
+/* ================= WRAPPER ================= */
+
+.struktur-wrapper {
+    width: 1150px;
+    min-width: 1150px;
+
+    max-width: none;
+
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    box-sizing: border-box;
+}
+
+
+/* ================= KARTU ================= */
+
+.kotak-struktur {
+    width: 240px;
+    min-width: 240px;
+    min-height: 300px;
+
+    background: #ffffff;
+
+    border: 3px solid #7a1025;
+    border-radius: 20px;
+
+    padding: 20px;
+
+    box-sizing: border-box;
+
+    text-align: center;
+
+    position: relative;
+    z-index: 2;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.10);
+}
+
+
+/* ================= FOTO ================= */
+
+.kotak-struktur img {
+    width: 120px !important;
+    height: 150px !important;
+
+    min-width: 120px !important;
+    max-width: 120px !important;
+
+    object-fit: cover !important;
+    object-position: center top;
+
+    display: block;
+
+    margin: 0 auto 15px;
+
+    border-radius: 8px;
+}
+
+
+/* ================= JABATAN ================= */
+
+.kotak-struktur h3 {
+    margin: 10px 0;
+
+    color: #7a1025;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+}
+
+
+/* ================= NAMA ================= */
+
+.kotak-struktur p {
+    margin: 0;
+
+    color: #333;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+}
+
+
+/* ==========================================================
+   KEPALA DESA / SEKRETARIS
+========================================================== */
+
+.struktur-level {
+    display: flex;
+
+    justify-content: center;
+
+    width: 100%;
+
+    position: relative;
+}
+
+
+/* ================= GARIS VERTIKAL ================= */
+
+.garis-vertikal {
+    width: 4px;
+
+    height: 60px;
+
+    background: #7a1025;
+
+    flex-shrink: 0;
+}
+
+
+/* ==========================================================
+   GARIS HORIZONTAL
+========================================================== */
+
+.garis-horizontal {
+    width: 1050px;
+
+    min-width: 1050px;
+
+    height: 4px;
+
+    background: #7a1025;
+
+    flex-shrink: 0;
+}
+
+
+/* ==========================================================
+   4 KASI / KAUR
+========================================================== */
+
+.level-baris {
+
+    width: 1050px;
+    min-width: 1050px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    box-sizing: border-box;
+
+    position: relative;
+}
+
+
+/* ==========================================================
+   CABANG KASI / KAUR
+========================================================== */
+
+.level-baris .cabang-struktur {
+
+    width: 100%;
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding-top: 45px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   GARIS TURUN KASI / KAUR
+========================================================== */
+
+.level-baris .garis-cabang {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 4px;
+
+    height: 45px;
+
+    background: #7a1025;
+
+    z-index: 1;
+}
+
+
+/* ==========================================================
+   KARTU KASI / KAUR
+========================================================== */
+
+.level-baris .kotak-struktur {
+
+    width: 100%;
+    min-width: 0;
+
+    min-height: 300px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   KEPALA DUSUN
+========================================================== */
+
+.dusun-row {
+
+    width: 850px;
+
+    min-width: 850px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 30px;
+
+    box-sizing: border-box;
+
+    position: relative;
+}
+
+
+/* ==========================================================
+   CABANG KEPALA DUSUN
+========================================================== */
+
+.dusun-row .cabang-struktur {
+
+    width: 100%;
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    padding-top: 45px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   GARIS TURUN KEPALA DUSUN
+========================================================== */
+
+.dusun-row .garis-cabang {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 4px;
+
+    height: 45px;
+
+    background: #7a1025;
+
+    z-index: 1;
+}
+
+
+/* ==========================================================
+   KARTU KEPALA DUSUN
+========================================================== */
+
+.dusun-row .kotak-struktur {
+
+    width: 100%;
+
+    min-width: 0;
+
+    min-height: 300px;
+
+    box-sizing: border-box;
+}
+
+
+/* ==========================================================
+   GARIS SELALU DI ATAS
+========================================================== */
+
+.garis-vertikal,
+.garis-horizontal,
+.garis-cabang {
+
+    z-index: 1;
+
+}
+
+
+/* ==========================================================
+   DESKTOP BESAR
+========================================================== */
+
+@media (min-width: 1400px) {
+
+    .struktur-wrapper {
+        width: 1150px;
+        min-width: 1150px;
+    }
+
+}
+
+
+/* ==========================================================
+   LAPTOP
+   Tetap 4 kolom
+========================================================== */
+
+@media (max-width: 1200px) {
+
+    .struktur-organisasi {
+        overflow-x: auto;
+    }
+
+    .struktur-wrapper {
+        width: 1150px;
+        min-width: 1150px;
+    }
+
+    .level-baris {
+        width: 1050px;
+        min-width: 1050px;
+
+        grid-template-columns:
+            repeat(4, 1fr);
+    }
+
+    .garis-horizontal {
+        width: 1050px;
+        min-width: 1050px;
+    }
+
+    .dusun-row {
+        width: 850px;
+        min-width: 850px;
+
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+}
+
+
+/* ==========================================================
+   TABLET
+   TETAP HORIZONTAL
+========================================================== */
+
+@media (max-width: 900px) {
+
+    .struktur-organisasi {
+        overflow-x: auto;
+    }
+
+    .struktur-wrapper {
+        width: 1150px;
+        min-width: 1150px;
+    }
+
+    .level-baris {
+        width: 1050px;
+        min-width: 1050px;
+
+        grid-template-columns:
+            repeat(4, 1fr);
+
+        gap: 20px;
+    }
+
+    .dusun-row {
+        width: 850px;
+        min-width: 850px;
+
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+}
+
+
+/* ==========================================================
+   HP
+   Tetap horizontal dan bisa digeser
+========================================================== */
+
+@media (max-width: 600px) {
+
+    .struktur-organisasi {
+        width: 100%;
+
+        padding-left: 10px;
+        padding-right: 10px;
+
+        overflow-x: auto;
+        overflow-y: visible;
+    }
+
+    .struktur-wrapper {
+        width: 1150px;
+        min-width: 1150px;
+    }
+
+    .level-baris {
+        width: 1050px;
+        min-width: 1050px;
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(4, 1fr);
+
+        gap: 20px;
+    }
+
+    .dusun-row {
+        width: 850px;
+        min-width: 850px;
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 30px;
+    }
+
+    /* JANGAN sembunyikan garis */
+    .level-baris .garis-cabang,
+    .dusun-row .garis-cabang {
+        display: block;
+    }
+
+}
+
+.struktur-organisasi .judul-struktur {
+    width: 1100px;
+    max-width: calc(100% - 40px);
+
+    margin: 0 auto 60px;
+
+    text-align: center;
+
+    position: relative;
+
+    /* Geser judul mengikuti posisi tengah kartu */
+    left: 220px;
+
+    box-sizing: border-box;
+}
+/* =====================================================
+   TABEL DATA DESA - TANAH SAWAH
+===================================================== */
+
+.batas-wilayah {
+    width: 90% !important;
+    max-width: 1200px !important;
+    margin: 50px auto !important;
+}
+
+.batas-wilayah .section-title {
+    color: #7a1025 !important;
+    font-size: 42px !important;
+    font-weight: 800 !important;
+    margin-bottom: 30px !important;
+}
+
+.batas-wilayah .section-title span {
+    color: #a51f3d !important;
+}
+
+.batas-wilayah .table-container {
+    width: 100% !important;
+    overflow-x: auto !important;
+}
+
+.batas-wilayah table.tabel-batas {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    border-spacing: 0 !important;
+    background: #ffffff !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08) !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+}
+
+/* HEADER */
+
+.batas-wilayah table.tabel-batas thead {
+    background: #7a1025 !important;
+}
+
+.batas-wilayah table.tabel-batas thead tr {
+    background: #7a1025 !important;
+}
+
+.batas-wilayah table.tabel-batas th {
+    background: #7a1025 !important;
+    color: #ffffff !important;
+    padding: 18px 20px !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    text-align: left !important;
+    border: none !important;
+}
+
+/* ISI TABEL */
+
+.batas-wilayah table.tabel-batas td {
+    background: #ffffff !important;
+    color: #333333 !important;
+    padding: 17px 20px !important;
+    font-size: 17px !important;
+    border-bottom: 1px solid #eeeeee !important;
+    text-align: left !important;
+}
+
+/* BARIS GENAP */
+
+.batas-wilayah table.tabel-batas tbody tr:nth-child(even) td {
+    background: #faf5f6 !important;
+}
+
+/* HOVER */
+
+.batas-wilayah table.tabel-batas tbody tr:hover td {
+    background: #f5e9ec !important;
+}
+
+/* KOLOM NOMOR */
+
+.batas-wilayah table.tabel-batas th:first-child,
+.batas-wilayah table.tabel-batas td:first-child {
+    width: 80px !important;
+    text-align: center !important;
+}
+
+/* KOLOM LUAS */
+
+.batas-wilayah table.tabel-batas th:last-child,
+.batas-wilayah table.tabel-batas td:last-child {
+    width: 180px !important;
+    text-align: center !important;
+}
+
+
+/* =====================================================
+   RESPONSIVE HP
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .batas-wilayah {
+        width: 94% !important;
+    }
+
+    .batas-wilayah .section-title {
+        font-size: 30px !important;
+    }
+
+    .batas-wilayah table.tabel-batas th,
+    .batas-wilayah table.tabel-batas td {
+        padding: 12px !important;
+        font-size: 14px !important;
+    }
+
+}
